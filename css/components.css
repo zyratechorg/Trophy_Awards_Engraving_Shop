@@ -876,3 +876,19 @@
   .process-steps { grid-template-columns: 1fr 1fr; }
   .footer-grid { grid-template-columns: 1fr; }
 }
+
+/* Custom Image Logo */
+.site-logo {
+  width: 46px !important;
+  height: 46px !important;
+  aspect-ratio: 1/1 !important;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  object-fit: cover;
+  object-position: center;
+}
+
+:root.light-theme .site-logo {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+

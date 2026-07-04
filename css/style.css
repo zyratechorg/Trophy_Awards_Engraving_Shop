@@ -632,3 +632,7 @@ textarea.form-control { resize: vertical; min-height: 120px; }
 @media (max-width: 480px) {
   :root { --space-lg: 1.25rem; }
 }
+
+/* Logo Theme Switching */
+:root.light-theme .logo-dark { display: none !important; }
+:root.light-theme .logo-light { display: block !important; }

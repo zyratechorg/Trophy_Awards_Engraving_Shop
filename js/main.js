@@ -254,10 +254,10 @@
   const savedTheme = localStorage.getItem('theme');
   if (savedTheme === 'light') {
     document.documentElement.classList.add('light-theme');
-    themeToggles.forEach(btn => btn.innerHTML = '<i class="fa-solid fa-sun"></i>');
+    themeToggles.forEach(btn => btn.innerHTML = '<i class="ph ph-sun"></i>');
   } else {
     document.documentElement.classList.remove('light-theme');
-    themeToggles.forEach(btn => btn.innerHTML = '<i class="fa-solid fa-moon"></i>');
+    themeToggles.forEach(btn => btn.innerHTML = '<i class="ph ph-moon"></i>');
   }
 
   // Init RTL
@@ -272,7 +272,7 @@
     toggle.addEventListener('click', () => {
       const isLight = document.documentElement.classList.toggle('light-theme');
       localStorage.setItem('theme', isLight ? 'light' : 'dark');
-      const icon = isLight ? '<i class="fa-solid fa-sun"></i>' : '<i class="fa-solid fa-moon"></i>';
+      const icon = isLight ? '<i class="ph ph-sun"></i>' : '<i class="ph ph-moon"></i>';
       themeToggles.forEach(btn => btn.innerHTML = icon);
     });
   });
