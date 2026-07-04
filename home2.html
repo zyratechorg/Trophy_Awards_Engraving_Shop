@@ -103,8 +103,13 @@
         </span>
       </a>
       <ul class="nav-links" role="list">
-        <li><a href="index.html" class="nav-link" id="nav-home">Home</a></li>
-        <li><a href="home2.html" class="nav-link active" id="nav-home2">Home 2</a></li>
+        <li class="nav-dropdown">
+          <a href="#" class="nav-link" id="nav-home-dropdown" onclick="event.preventDefault();">Home <i class="ph ph-caret-down"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="index.html" class="dropdown-link" id="nav-home">Home 1</a></li>
+            <li><a href="home2.html" class="dropdown-link" id="nav-home2">Home 2</a></li>
+          </ul>
+        </li>
         <li><a href="about.html" class="nav-link" id="nav-about">About</a></li>
         <li><a href="engraving-services.html" class="nav-link" id="nav-services">Engraving</a></li>
         <li><a href="products.html" class="nav-link" id="nav-products">Products</a></li>
@@ -141,8 +146,15 @@
     <button class="mobile-close" id="mobile-close-btn" aria-label="Close menu">✕</button>
   </div>
   <nav class="mobile-nav-links" role="navigation">
-    <a href="index.html" class="mobile-nav-link"><span class="link-icon"><i class="ph ph-house"></i></span>Home</a>
-    <a href="home2.html" class="mobile-nav-link active"><span class="link-icon"><i class="ph ph-star"></i></span>Home 2</a>
+    <div class="mobile-nav-dropdown">
+      <div class="mobile-nav-link" style="cursor:pointer;" onclick="var el = this.nextElementSibling; el.style.display = el.style.display === 'none' ? 'flex' : 'none';">
+        <span class="link-icon"><i class="ph ph-house"></i></span>Home <i class="ph ph-caret-down" style="margin-left:auto;"></i>
+      </div>
+      <div class="mobile-dropdown-content" style="display: none; flex-direction: column; padding-left: 2rem;">
+        <a href="index.html" class="mobile-nav-link" style="padding: 0.5rem 1rem;">Home 1</a>
+        <a href="home2.html" class="mobile-nav-link" style="padding: 0.5rem 1rem;">Home 2</a>
+      </div>
+    </div>
     <a href="about.html" class="mobile-nav-link"><span class="link-icon"><i class="ph ph-info"></i></span>About Us</a>
     <a href="engraving-services.html" class="mobile-nav-link"><span class="link-icon"><i class="ph ph-pen-nib"></i></span>Engraving Services</a>
     <a href="products.html" class="mobile-nav-link"><span class="link-icon"><i class="ph ph-trophy"></i></span>Products</a>

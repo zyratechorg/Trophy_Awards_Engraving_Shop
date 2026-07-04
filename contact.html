@@ -90,8 +90,15 @@
         </span>
       </a><button class="mobile-close" id="mobile-close-btn">✕</button></div>
   <nav class="mobile-nav-links">
-    <a href="index.html" class="mobile-nav-link"><span class="link-icon"><i class="ph ph-house"></i></span>Home</a>
-    <a href="home2.html" class="mobile-nav-link"><span class="link-icon"><i class="ph ph-star"></i></span>Home 2</a>
+    <div class="mobile-nav-dropdown">
+      <div class="mobile-nav-link" style="cursor:pointer;" onclick="var el = this.nextElementSibling; el.style.display = el.style.display === 'none' ? 'flex' : 'none';">
+        <span class="link-icon"><i class="ph ph-house"></i></span>Home <i class="ph ph-caret-down" style="margin-left:auto;"></i>
+      </div>
+      <div class="mobile-dropdown-content" style="display: none; flex-direction: column; padding-left: 2rem;">
+        <a href="index.html" class="mobile-nav-link" style="padding: 0.5rem 1rem;">Home 1</a>
+        <a href="home2.html" class="mobile-nav-link" style="padding: 0.5rem 1rem;">Home 2</a>
+      </div>
+    </div>
     <a href="about.html" class="mobile-nav-link"><span class="link-icon"><i class="ph ph-info"></i></span>About Us</a>
     <a href="engraving-services.html" class="mobile-nav-link"><span class="link-icon"><i class="ph ph-pen-nib"></i></span>Engraving Services</a>
     <a href="products.html" class="mobile-nav-link"><span class="link-icon"><i class="ph ph-trophy"></i></span>Products</a>
